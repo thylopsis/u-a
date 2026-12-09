@@ -5,7 +5,7 @@ on:
 permissions:
   contents: write
 env:
-  APP_NAME: asistencia_maestros
+  APP_NAME: asistenciamaestros
 jobs:
   android:
     runs-on: ubuntu-latest
